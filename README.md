@@ -5,7 +5,7 @@ An image that bundles:
 | Component | Source |
 |---|---|
 | **Kresus** | npm release pinned in the Dockerfile (`0.26.0`, build-arg `KRESUS_VERSION`) |
-| **Woob** | https://gitlab.com/woob/woob at the master commit the patches were made against (`3bc0f159c`, build-arg `WOOB_REF`: branch, tag or full SHA) |
+| **Woob** | https://gitlab.com/woob/woob at the master commit the patches were made against (`c1ac14c85`, build-arg `WOOB_REF`: branch, tag or full SHA) |
 | **Patched modules** | `boursedirect`, `esalia`, `fortuneo`, `bp`: one patch per module in `patches/`, applied on top of master |
 | **`bp` module** | the master one, with what its Selenium login needs: Firefox ESR, geckodriver, `selenium` |
 | **Sure bridge** | `sure-bridge/sure-bridge.py`, run every day by the `sure-bridge` service |
