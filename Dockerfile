@@ -15,7 +15,7 @@ FROM ${NODE_IMAGE} AS builder
 ARG KRESUS_VERSION=0.26.0
 ARG WOOB_REPO=https://gitlab.com/woob/woob.git
 # Branch, tag or full commit SHA (this one is the master the patches were made against)
-ARG WOOB_REF=c1ac14c85b4857dcc59d32aba23de3e59fe45a8e
+ARG WOOB_REF=851379c409ceeb66e3e99a6f3b26881f8d3f469a
 ARG BETTER_SQLITE3_VERSION=12
 # Woob (selenium.py) still uses find_element_by_xpath (removed in 4.3), capabilities= and service_log_path= (4.10)
 ARG SELENIUM_VERSION=4.2.0

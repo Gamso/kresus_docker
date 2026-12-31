@@ -1,8 +1,8 @@
 diff --git a/modules/fortuneo/browser.py b/modules/fortuneo/browser.py
-index 3dc5c23..84d04ff 100644
+index 5d14b2538..0248c3200 100644
 --- a/modules/fortuneo/browser.py
 +++ b/modules/fortuneo/browser.py
-@@ -725,13 +725,17 @@ def iter_history(self, account):
+@@ -846,13 +846,17 @@ def iter_history(self, account):
              return transactions
  
          if self.account_history.is_here():
